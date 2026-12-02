@@ -1,0 +1,24 @@
+id,name,owner,start,due,baseline_due,status,percent_complete,milestone,depends_on,effort
+T01,Project kickoff and charter sign-off,A. Lindqvist,2026-09-01,2026-09-05,2026-09-05,Done,100,yes,,1
+T02,Current-state process mapping (finance),R. Okafor,2026-09-08,2026-09-26,2026-09-26,Done,100,,T01,8
+T03,Current-state process mapping (operations),J. Brandt,2026-09-08,2026-10-03,2026-09-26,Done,100,,T01,8
+T04,Requirements sign-off,A. Lindqvist,2026-10-06,2026-10-06,2026-09-30,Done,100,yes,T02;T03,1
+T05,Chart of accounts redesign,R. Okafor,2026-10-06,2026-10-31,2026-10-24,Done,100,,T04,10
+T06,ERP environment provisioning,M. Novak,2026-10-06,2026-10-17,2026-10-17,Done,100,,T04,5
+T07,Configure GL and AP modules,M. Novak,2026-10-20,2026-11-21,2026-11-14,In Progress,80,,T05;T06,15
+T08,Configure inventory and MRP,J. Brandt,2026-10-20,2026-11-26,2026-11-21,In Progress,55,,T06,15
+T09,Vendor master data cleanup,C. Hale,2026-10-13,2026-11-14,2026-11-14,In Progress,60,,,10
+T10,Customer master data cleanup,C. Hale,2026-10-13,2026-11-21,2026-11-21,In Progress,70,,,8
+T11,Build legacy-to-ERP data migration scripts,M. Novak,2026-11-02,2026-12-05,2026-12-05,In Progress,40,,T09;T10,12
+T12,Integration: EDI with top 5 customers,,2026-11-09,2026-12-12,2026-12-12,Not Started,0,,T07,10
+T13,Integration: payroll export,D. Castillo,2026-11-16,2026-12-04,2026-12-04,In Progress,50,,T07,5
+T14,Configuration complete,A. Lindqvist,2026-12-01,2026-12-01,2026-11-24,Not Started,0,yes,T07;T08,1
+T15,Test scripts written (SIT),R. Mercer,2026-11-09,2026-12-04,2026-12-04,In Progress,65,,,8
+T16,System integration testing,R. Mercer,2026-12-07,2026-12-23,2026-12-18,Not Started,0,,T14;T15;T11,15
+T17,Mock data conversion #1,M. Novak,2026-12-08,2026-12-11,2026-12-04,Not Started,0,,T11,4
+T18,User acceptance testing,R. Mercer,2027-01-04,2027-01-22,2027-01-15,Not Started,0,,T16,15
+T19,Train-the-trainer sessions,K. Ishikawa,2027-01-11,2027-01-22,2027-01-22,Not Started,0,,,6
+T20,End-user training (120 users),K. Ishikawa,2027-01-25,2027-02-12,2027-02-12,Not Started,0,,T19,12
+T21,Cutover plan and rehearsal,A. Lindqvist,2027-01-25,2027-02-19,2027-02-12,Not Started,0,,T18,8
+T22,Go-live,A. Lindqvist,2027-03-01,2027-03-01,2027-02-22,Not Started,0,yes,T20;T21,1
+T23,Hypercare (4 weeks),M. Novak,2027-03-01,2027-03-26,2027-03-19,Not Started,0,,T22,10

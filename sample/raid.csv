@@ -1,0 +1,11 @@
+id,type,title,owner,probability,impact,status,due,mitigation
+R1,risk,Inventory module config behind; MRP logic more custom than scoped,J. Brandt,4,4,Open,2026-11-28,Vendor consultant 2 days/week through Dec; descope lot tracking to phase 2 if needed
+R2,risk,Key finance SME (R. Okafor) also running year-end close in Dec-Jan,A. Lindqvist,4,5,Open,2026-11-20,
+R3,risk,Legacy data quality worse than assumed (duplicate vendors ~18%),C. Hale,3,4,Open,2026-12-12,Dedupe rules agreed; second pass scheduled
+R4,risk,EDI partners slow to schedule test windows,,3,3,Open,2026-12-15,Start outreach now with test calendar
+R5,risk,Go-live in March overlaps with Q1 production ramp,A. Lindqvist,2,5,Open,2027-01-15,Sponsor decision on go-live date at Jan steering meeting
+I1,issue,ERP sandbox refresh failed; 3 days lost on GL config,M. Novak,,,Open,2026-11-25,Vendor ticket #44821 open
+I2,issue,Payroll provider changed export format,D. Castillo,,,Resolved,2026-11-18,Mapped new format
+A1,assumption,Legacy system stays read-only available for 12 months after go-live,A. Lindqvist,,,Open,,Confirm with IT and license vendor
+D1,dependency,Network upgrade at plant 2 (IT infrastructure team) before SIT,M. Novak,,,Open,2026-11-30,Escalated to IT director
+D2,dependency,Banking partner positive-pay file spec,R. Okafor,,,Open,2026-12-19,
